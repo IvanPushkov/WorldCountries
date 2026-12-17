@@ -8,6 +8,7 @@ struct WorldCountries: App {
     var body: some Scene {
         WindowGroup {
             CountryListView(countryListModel: countryListModel)
+                .preferredColorScheme(.dark)
         }
     }
 }
